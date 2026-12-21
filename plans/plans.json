@@ -1,0 +1,578 @@
+[
+ {
+  "nom": "Plan masse",
+  "groupe": "Plans indice E (04/2024)",
+  "fichier": "p01.jpg",
+  "largeur": 3600,
+  "hauteur": 2547,
+  "vignette": "p01_v.jpg"
+ },
+ {
+  "nom": "Plan masse RDC",
+  "groupe": "Plans indice E (04/2024)",
+  "fichier": "p02.jpg",
+  "largeur": 3600,
+  "hauteur": 2547,
+  "vignette": "p02_v.jpg"
+ },
+ {
+  "nom": "Plan géomètre",
+  "groupe": "Plans indice E (04/2024)",
+  "fichier": "p03.jpg",
+  "largeur": 3600,
+  "hauteur": 2547,
+  "vignette": "p03_v.jpg"
+ },
+ {
+  "nom": "RDC – général",
+  "groupe": "Plans indice E (04/2024)",
+  "fichier": "p04.jpg",
+  "largeur": 3600,
+  "hauteur": 2547,
+  "vignette": "p04_v.jpg"
+ },
+ {
+  "nom": "RDC – Bât A",
+  "groupe": "Plans indice E (04/2024)",
+  "fichier": "p05.jpg",
+  "largeur": 3600,
+  "hauteur": 2547,
+  "vignette": "p05_v.jpg"
+ },
+ {
+  "nom": "RDC – Bât B",
+  "groupe": "Plans indice E (04/2024)",
+  "fichier": "p06.jpg",
+  "largeur": 3600,
+  "hauteur": 2547,
+  "vignette": "p06_v.jpg"
+ },
+ {
+  "nom": "R+1 – général",
+  "groupe": "Plans indice E (04/2024)",
+  "fichier": "p07.jpg",
+  "largeur": 3600,
+  "hauteur": 2547,
+  "vignette": "p07_v.jpg"
+ },
+ {
+  "nom": "R+1 – Bât A",
+  "groupe": "Plans indice E (04/2024)",
+  "fichier": "p08.jpg",
+  "largeur": 3600,
+  "hauteur": 2547,
+  "vignette": "p08_v.jpg"
+ },
+ {
+  "nom": "R+1 – Bât B",
+  "groupe": "Plans indice E (04/2024)",
+  "fichier": "p09.jpg",
+  "largeur": 3600,
+  "hauteur": 2547,
+  "vignette": "p09_v.jpg"
+ },
+ {
+  "nom": "R+2 – général",
+  "groupe": "Plans indice E (04/2024)",
+  "fichier": "p10.jpg",
+  "largeur": 3600,
+  "hauteur": 2547,
+  "vignette": "p10_v.jpg"
+ },
+ {
+  "nom": "R+2 – Bât A",
+  "groupe": "Plans indice E (04/2024)",
+  "fichier": "p11.jpg",
+  "largeur": 3600,
+  "hauteur": 2547,
+  "vignette": "p11_v.jpg"
+ },
+ {
+  "nom": "R+2 – Bât B",
+  "groupe": "Plans indice E (04/2024)",
+  "fichier": "p12.jpg",
+  "largeur": 3600,
+  "hauteur": 2547,
+  "vignette": "p12_v.jpg"
+ },
+ {
+  "nom": "R+3 – général",
+  "groupe": "Plans indice E (04/2024)",
+  "fichier": "p13.jpg",
+  "largeur": 3600,
+  "hauteur": 2547,
+  "vignette": "p13_v.jpg"
+ },
+ {
+  "nom": "R+3 – Bât A",
+  "groupe": "Plans indice E (04/2024)",
+  "fichier": "p14.jpg",
+  "largeur": 3600,
+  "hauteur": 2547,
+  "vignette": "p14_v.jpg"
+ },
+ {
+  "nom": "R+3 – Bât B",
+  "groupe": "Plans indice E (04/2024)",
+  "fichier": "p15.jpg",
+  "largeur": 3600,
+  "hauteur": 2547,
+  "vignette": "p15_v.jpg"
+ },
+ {
+  "nom": "R+4 – général",
+  "groupe": "Plans indice E (04/2024)",
+  "fichier": "p16.jpg",
+  "largeur": 3600,
+  "hauteur": 2547,
+  "vignette": "p16_v.jpg"
+ },
+ {
+  "nom": "R+4 – Bât A",
+  "groupe": "Plans indice E (04/2024)",
+  "fichier": "p17.jpg",
+  "largeur": 3600,
+  "hauteur": 2547,
+  "vignette": "p17_v.jpg"
+ },
+ {
+  "nom": "R+4 – Bât B",
+  "groupe": "Plans indice E (04/2024)",
+  "fichier": "p18.jpg",
+  "largeur": 3600,
+  "hauteur": 2547,
+  "vignette": "p18_v.jpg"
+ },
+ {
+  "nom": "Façade Est – Bât A",
+  "groupe": "Façades",
+  "fichier": "p19.jpg",
+  "largeur": 3600,
+  "hauteur": 2547,
+  "vignette": "p19_v.jpg"
+ },
+ {
+  "nom": "Façade Nord – Bât A",
+  "groupe": "Façades",
+  "fichier": "p20.jpg",
+  "largeur": 3600,
+  "hauteur": 2547,
+  "vignette": "p20_v.jpg"
+ },
+ {
+  "nom": "Façade Ouest – Bât A",
+  "groupe": "Façades",
+  "fichier": "p21.jpg",
+  "largeur": 3600,
+  "hauteur": 2547,
+  "vignette": "p21_v.jpg"
+ },
+ {
+  "nom": "Façade Sud – Bât A",
+  "groupe": "Façades",
+  "fichier": "p22.jpg",
+  "largeur": 3600,
+  "hauteur": 2547,
+  "vignette": "p22_v.jpg"
+ },
+ {
+  "nom": "Façade Est – Bât B",
+  "groupe": "Façades",
+  "fichier": "p23.jpg",
+  "largeur": 3600,
+  "hauteur": 2547,
+  "vignette": "p23_v.jpg"
+ },
+ {
+  "nom": "Façade Nord – Bât B",
+  "groupe": "Façades",
+  "fichier": "p24.jpg",
+  "largeur": 3600,
+  "hauteur": 2547,
+  "vignette": "p24_v.jpg"
+ },
+ {
+  "nom": "Façade Ouest – Bât B",
+  "groupe": "Façades",
+  "fichier": "p25.jpg",
+  "largeur": 3600,
+  "hauteur": 2547,
+  "vignette": "p25_v.jpg"
+ },
+ {
+  "nom": "Façade Sud – Bât B",
+  "groupe": "Façades",
+  "fichier": "p26.jpg",
+  "largeur": 3600,
+  "hauteur": 2547,
+  "vignette": "p26_v.jpg"
+ },
+ {
+  "nom": "Coupe AA – Bât A",
+  "groupe": "Coupes",
+  "fichier": "p27.jpg",
+  "largeur": 3600,
+  "hauteur": 2547,
+  "vignette": "p27_v.jpg"
+ },
+ {
+  "nom": "Coupe BB – Bât A",
+  "groupe": "Coupes",
+  "fichier": "p28.jpg",
+  "largeur": 3600,
+  "hauteur": 2547,
+  "vignette": "p28_v.jpg"
+ },
+ {
+  "nom": "Coupe AA – Bât B",
+  "groupe": "Coupes",
+  "fichier": "p29.jpg",
+  "largeur": 3600,
+  "hauteur": 2547,
+  "vignette": "p29_v.jpg"
+ },
+ {
+  "nom": "PV Bât A – Plan masse",
+  "groupe": "Plans de vente Bât A (01/2026)",
+  "fichier": "p30.jpg",
+  "largeur": 3200,
+  "hauteur": 2263,
+  "vignette": "p30_v.jpg"
+ },
+ {
+  "nom": "PV Bât A – RDC général",
+  "groupe": "Plans de vente Bât A (01/2026)",
+  "fichier": "p31.jpg",
+  "largeur": 3200,
+  "hauteur": 2263,
+  "vignette": "p31_v.jpg"
+ },
+ {
+  "nom": "PV Bât A – R+1 général",
+  "groupe": "Plans de vente Bât A (01/2026)",
+  "fichier": "p32.jpg",
+  "largeur": 3200,
+  "hauteur": 2263,
+  "vignette": "p32_v.jpg"
+ },
+ {
+  "nom": "PV Bât A – Logt A101",
+  "groupe": "Plans de vente Bât A (01/2026)",
+  "fichier": "p33.jpg",
+  "largeur": 3200,
+  "hauteur": 2263,
+  "vignette": "p33_v.jpg"
+ },
+ {
+  "nom": "PV Bât A – Logt A102",
+  "groupe": "Plans de vente Bât A (01/2026)",
+  "fichier": "p34.jpg",
+  "largeur": 3200,
+  "hauteur": 2263,
+  "vignette": "p34_v.jpg"
+ },
+ {
+  "nom": "PV Bât A – Logt A104",
+  "groupe": "Plans de vente Bât A (01/2026)",
+  "fichier": "p35.jpg",
+  "largeur": 3200,
+  "hauteur": 2263,
+  "vignette": "p35_v.jpg"
+ },
+ {
+  "nom": "PV Bât A – Logt A105",
+  "groupe": "Plans de vente Bât A (01/2026)",
+  "fichier": "p36.jpg",
+  "largeur": 3200,
+  "hauteur": 2263,
+  "vignette": "p36_v.jpg"
+ },
+ {
+  "nom": "PV Bât A – Logt A106",
+  "groupe": "Plans de vente Bât A (01/2026)",
+  "fichier": "p37.jpg",
+  "largeur": 3200,
+  "hauteur": 2263,
+  "vignette": "p37_v.jpg"
+ },
+ {
+  "nom": "PV Bât A – Logt A107",
+  "groupe": "Plans de vente Bât A (01/2026)",
+  "fichier": "p38.jpg",
+  "largeur": 3200,
+  "hauteur": 2263,
+  "vignette": "p38_v.jpg"
+ },
+ {
+  "nom": "PV Bât A – Logt A108",
+  "groupe": "Plans de vente Bât A (01/2026)",
+  "fichier": "p39.jpg",
+  "largeur": 3200,
+  "hauteur": 2263,
+  "vignette": "p39_v.jpg"
+ },
+ {
+  "nom": "PV Bât A – Logt A109",
+  "groupe": "Plans de vente Bât A (01/2026)",
+  "fichier": "p40.jpg",
+  "largeur": 3200,
+  "hauteur": 2263,
+  "vignette": "p40_v.jpg"
+ },
+ {
+  "nom": "PV Bât A – Logt A110",
+  "groupe": "Plans de vente Bât A (01/2026)",
+  "fichier": "p41.jpg",
+  "largeur": 3200,
+  "hauteur": 2263,
+  "vignette": "p41_v.jpg"
+ },
+ {
+  "nom": "PV Bât A – R+2 général",
+  "groupe": "Plans de vente Bât A (01/2026)",
+  "fichier": "p42.jpg",
+  "largeur": 3200,
+  "hauteur": 2263,
+  "vignette": "p42_v.jpg"
+ },
+ {
+  "nom": "PV Bât A – Logt A201",
+  "groupe": "Plans de vente Bât A (01/2026)",
+  "fichier": "p43.jpg",
+  "largeur": 3200,
+  "hauteur": 2263,
+  "vignette": "p43_v.jpg"
+ },
+ {
+  "nom": "PV Bât A – Logt A202",
+  "groupe": "Plans de vente Bât A (01/2026)",
+  "fichier": "p44.jpg",
+  "largeur": 3200,
+  "hauteur": 2263,
+  "vignette": "p44_v.jpg"
+ },
+ {
+  "nom": "PV Bât A – Logt A203",
+  "groupe": "Plans de vente Bât A (01/2026)",
+  "fichier": "p45.jpg",
+  "largeur": 3200,
+  "hauteur": 2263,
+  "vignette": "p45_v.jpg"
+ },
+ {
+  "nom": "PV Bât A – Logt A204",
+  "groupe": "Plans de vente Bât A (01/2026)",
+  "fichier": "p46.jpg",
+  "largeur": 3200,
+  "hauteur": 2263,
+  "vignette": "p46_v.jpg"
+ },
+ {
+  "nom": "PV Bât A – Logt A205",
+  "groupe": "Plans de vente Bât A (01/2026)",
+  "fichier": "p47.jpg",
+  "largeur": 3200,
+  "hauteur": 2263,
+  "vignette": "p47_v.jpg"
+ },
+ {
+  "nom": "PV Bât A – Logt A206",
+  "groupe": "Plans de vente Bât A (01/2026)",
+  "fichier": "p48.jpg",
+  "largeur": 3200,
+  "hauteur": 2263,
+  "vignette": "p48_v.jpg"
+ },
+ {
+  "nom": "PV Bât A – Logt A207",
+  "groupe": "Plans de vente Bât A (01/2026)",
+  "fichier": "p49.jpg",
+  "largeur": 3200,
+  "hauteur": 2263,
+  "vignette": "p49_v.jpg"
+ },
+ {
+  "nom": "PV Bât A – Logt A208",
+  "groupe": "Plans de vente Bât A (01/2026)",
+  "fichier": "p50.jpg",
+  "largeur": 3200,
+  "hauteur": 2263,
+  "vignette": "p50_v.jpg"
+ },
+ {
+  "nom": "PV Bât A – Logt A209",
+  "groupe": "Plans de vente Bât A (01/2026)",
+  "fichier": "p51.jpg",
+  "largeur": 3200,
+  "hauteur": 2263,
+  "vignette": "p51_v.jpg"
+ },
+ {
+  "nom": "PV Bât A – Logt A210",
+  "groupe": "Plans de vente Bât A (01/2026)",
+  "fichier": "p52.jpg",
+  "largeur": 3200,
+  "hauteur": 2263,
+  "vignette": "p52_v.jpg"
+ },
+ {
+  "nom": "PV Bât A – Logt A211",
+  "groupe": "Plans de vente Bât A (01/2026)",
+  "fichier": "p53.jpg",
+  "largeur": 3200,
+  "hauteur": 2263,
+  "vignette": "p53_v.jpg"
+ },
+ {
+  "nom": "PV Bât A – Logt A212",
+  "groupe": "Plans de vente Bât A (01/2026)",
+  "fichier": "p54.jpg",
+  "largeur": 3200,
+  "hauteur": 2263,
+  "vignette": "p54_v.jpg"
+ },
+ {
+  "nom": "PV Bât A – R+3 général",
+  "groupe": "Plans de vente Bât A (01/2026)",
+  "fichier": "p55.jpg",
+  "largeur": 3200,
+  "hauteur": 2263,
+  "vignette": "p55_v.jpg"
+ },
+ {
+  "nom": "PV Bât A – Logt A301",
+  "groupe": "Plans de vente Bât A (01/2026)",
+  "fichier": "p56.jpg",
+  "largeur": 3200,
+  "hauteur": 2263,
+  "vignette": "p56_v.jpg"
+ },
+ {
+  "nom": "PV Bât A – Logt A302",
+  "groupe": "Plans de vente Bât A (01/2026)",
+  "fichier": "p57.jpg",
+  "largeur": 3200,
+  "hauteur": 2263,
+  "vignette": "p57_v.jpg"
+ },
+ {
+  "nom": "PV Bât A – Logt A303",
+  "groupe": "Plans de vente Bât A (01/2026)",
+  "fichier": "p58.jpg",
+  "largeur": 3200,
+  "hauteur": 2263,
+  "vignette": "p58_v.jpg"
+ },
+ {
+  "nom": "PV Bât A – Logt A304",
+  "groupe": "Plans de vente Bât A (01/2026)",
+  "fichier": "p59.jpg",
+  "largeur": 3200,
+  "hauteur": 2263,
+  "vignette": "p59_v.jpg"
+ },
+ {
+  "nom": "PV Bât A – Logt A305",
+  "groupe": "Plans de vente Bât A (01/2026)",
+  "fichier": "p60.jpg",
+  "largeur": 3200,
+  "hauteur": 2263,
+  "vignette": "p60_v.jpg"
+ },
+ {
+  "nom": "PV Bât A – Logt A306",
+  "groupe": "Plans de vente Bât A (01/2026)",
+  "fichier": "p61.jpg",
+  "largeur": 3200,
+  "hauteur": 2263,
+  "vignette": "p61_v.jpg"
+ },
+ {
+  "nom": "PV Bât A – Logt A307",
+  "groupe": "Plans de vente Bât A (01/2026)",
+  "fichier": "p62.jpg",
+  "largeur": 3200,
+  "hauteur": 2263,
+  "vignette": "p62_v.jpg"
+ },
+ {
+  "nom": "PV Bât A – Logt A308",
+  "groupe": "Plans de vente Bât A (01/2026)",
+  "fichier": "p63.jpg",
+  "largeur": 3200,
+  "hauteur": 2263,
+  "vignette": "p63_v.jpg"
+ },
+ {
+  "nom": "PV Bât A – Logt A309",
+  "groupe": "Plans de vente Bât A (01/2026)",
+  "fichier": "p64.jpg",
+  "largeur": 3200,
+  "hauteur": 2263,
+  "vignette": "p64_v.jpg"
+ },
+ {
+  "nom": "PV Bât A – Logt A310",
+  "groupe": "Plans de vente Bât A (01/2026)",
+  "fichier": "p65.jpg",
+  "largeur": 3200,
+  "hauteur": 2263,
+  "vignette": "p65_v.jpg"
+ },
+ {
+  "nom": "PV Bât A – Logt A311",
+  "groupe": "Plans de vente Bât A (01/2026)",
+  "fichier": "p66.jpg",
+  "largeur": 3200,
+  "hauteur": 2263,
+  "vignette": "p66_v.jpg"
+ },
+ {
+  "nom": "PV Bât A – Logt A312",
+  "groupe": "Plans de vente Bât A (01/2026)",
+  "fichier": "p67.jpg",
+  "largeur": 3200,
+  "hauteur": 2263,
+  "vignette": "p67_v.jpg"
+ },
+ {
+  "nom": "PV Bât A – R+4 général",
+  "groupe": "Plans de vente Bât A (01/2026)",
+  "fichier": "p68.jpg",
+  "largeur": 3200,
+  "hauteur": 2263,
+  "vignette": "p68_v.jpg"
+ },
+ {
+  "nom": "PV Bât A – Logt A401",
+  "groupe": "Plans de vente Bât A (01/2026)",
+  "fichier": "p69.jpg",
+  "largeur": 3200,
+  "hauteur": 2263,
+  "vignette": "p69_v.jpg"
+ },
+ {
+  "nom": "PV Bât A – Logt A402",
+  "groupe": "Plans de vente Bât A (01/2026)",
+  "fichier": "p70.jpg",
+  "largeur": 3200,
+  "hauteur": 2263,
+  "vignette": "p70_v.jpg"
+ },
+ {
+  "nom": "PV Bât A – Logt A403",
+  "groupe": "Plans de vente Bât A (01/2026)",
+  "fichier": "p71.jpg",
+  "largeur": 3200,
+  "hauteur": 2263,
+  "vignette": "p71_v.jpg"
+ },
+ {
+  "nom": "PV Bât A – Logt A404",
+  "groupe": "Plans de vente Bât A (01/2026)",
+  "fichier": "p72.jpg",
+  "largeur": 3200,
+  "hauteur": 2263,
+  "vignette": "p72_v.jpg"
+ }
+]
